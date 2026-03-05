@@ -8,6 +8,12 @@
       <div class="content-box">
         <p class="description">
           {{ t('careers.instructions.p1') }}
+          <a
+            :href="CONTACT.MAILTO"
+            class="email-link"
+          >
+            {{ CONTACT.EMAIL }}
+          </a>
         </p>
 
         <div class="details">
@@ -34,13 +40,15 @@
     <div class="decorative-logo">
       <img
         src="/images/atq.png"
-        alt="ATQ Media"
+        :alt="CONTACT.NAME"
       >
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
+import { CONTACT } from '~/constants/contact'
+
 const { t } = useI18n()
 </script>
 
@@ -93,6 +101,16 @@ const { t } = useI18n()
   line-height: 150%;
   color: #000000;
   margin: 0;
+}
+
+.email-link {
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.email-link:hover {
+  color: #008CED;
 }
 
 .details {

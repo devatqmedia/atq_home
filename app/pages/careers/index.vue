@@ -17,12 +17,13 @@
 import CareerHero from '~/components/careers/CareerHero.vue'
 import RecruitmentProcess from '~/components/careers/RecruitmentProcess.vue'
 import CareerInstructions from '~/components/careers/CareerInstructions.vue'
+import { CONTACT } from '~/constants/contact'
 
 const { t } = useI18n()
 
 // Meta tags for Careers page
 useHead({
-  title: `${t('careers.title')} - ATQ Media`,
+  title: `${t('careers.title')} - ${CONTACT.NAME}`,
   meta: [
     { name: 'description', content: t('careers.process') }
   ]

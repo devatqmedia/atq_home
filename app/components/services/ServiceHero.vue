@@ -9,9 +9,9 @@
         <p class="hero-description">
           {{ t('services.hero.description') }}
         </p>
-        <button
+        <a
           class="cta-button"
-          @click="openContactDialog"
+          :href="CONTACT.MAILTO"
         >
           <span class="cta-text">{{ t('services.hero.cta') }}</span>
           <div class="cta-icon">
@@ -31,32 +31,16 @@
               />
             </svg>
           </div>
-        </button>
+        </a>
       </div>
     </div>
-
-    <ContactDialog
-      v-if="showContactDialog"
-      @close="closeContactDialog"
-    />
   </section>
 </template>
 
 <script setup lang="ts">
-import ContactDialog from '../common/dialogs/ContactDialog.vue'
+import { CONTACT } from '~/constants/contact'
 
 const { t } = useI18n()
-const showContactDialog = ref(false)
-
-function openContactDialog() {
-  showContactDialog.value = true
-  document.body.style.overflow = 'hidden'
-}
-
-function closeContactDialog() {
-  showContactDialog.value = false
-  document.body.style.overflow = ''
-}
 </script>
 
 <style scoped>

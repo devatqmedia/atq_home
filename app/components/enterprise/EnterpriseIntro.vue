@@ -3,7 +3,7 @@
     <div class="decorative-logo">
       <img
         src="/images/atq.png"
-        alt="ATQ Media"
+        :alt="CONTACT.NAME"
       >
     </div>
 
@@ -64,6 +64,8 @@
 </template>
 
 <script setup lang="ts">
+import { CONTACT } from '~/constants/contact'
+
 const { t } = useI18n()
 </script>
 

@@ -4,14 +4,14 @@
     <div class="decorative-logo">
       <img
         src="/images/atq.png"
-        alt="ATQ Media"
+        :alt="CONTACT.NAME"
       >
     </div>
 
     <div class="section-container">
       <h2 class="section-title uppercase text-center">
         {{ t('careers.process') }}<br>
-        <span class="text-gradient">{{ t('careers.at') }} ATQ MEDIA</span>
+        <span class="text-gradient">{{ t('careers.at') }} {{ CONTACT.NAME }}</span>
       </h2>
 
       <div class="steps-container">
@@ -58,6 +58,8 @@
 </template>
 
 <script setup lang="ts">
+import { CONTACT } from '~/constants/contact'
+
 const { t } = useI18n()
 
 const steps = computed(() => [

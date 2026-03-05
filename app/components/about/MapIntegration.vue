@@ -108,9 +108,12 @@
               <h4 class="detail-title">
                 {{ t('footer.emailTitle') }}
               </h4>
-              <p class="detail-content">
+              <a
+                :href="CONTACT.MAILTO"
+                class="detail-content email-link"
+              >
                 {{ CONTACT.EMAIL }}
-              </p>
+              </a>
             </div>
           </div>
         </div>
@@ -254,6 +257,15 @@ const { t } = useI18n()
   line-height: normal;
   color: #667085;
   margin: 0;
+}
+
+.email-link {
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.email-link:hover {
+  color: #008CED;
 }
 
 .map-container {

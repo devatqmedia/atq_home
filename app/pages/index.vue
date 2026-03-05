@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { CONTACT } from '~/constants/contact'
 import HeroSection from '~/components/about/HeroSection.vue'
 import VisionMission from '~/components/about/VisionMission.vue'
 
@@ -10,7 +11,7 @@ const { t } = useI18n()
 
 // Meta tags for Home page
 useHead({
-  title: 'ATQ Media',
+  title: CONTACT.NAME,
   meta: [
     { name: 'description', content: t('hero.description') }
   ]

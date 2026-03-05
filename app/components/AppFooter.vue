@@ -9,7 +9,7 @@
           class="footer-logo"
         >
         <p class="footer-company-name">
-          {{ $t('footer.company_full') }}<br>
+          {{ $t('footer.company_full') }}
           <span class="footer-company-highlight">{{ $t('footer.company_name') }}</span>
         </p>
       </div>
@@ -32,7 +32,12 @@
               name="lucide:mail"
               class="footer-icon text-[#008CED]"
             />
-            <span class="footer-link">{{ CONTACT.EMAIL }}</span>
+            <a
+              :href="CONTACT.MAILTO"
+              class="footer-link"
+            >
+              {{ CONTACT.EMAIL }}
+            </a>
           </li>
           <li class="footer-li">
             <Icon
@@ -76,7 +81,7 @@
         </h3>
         <div class="footer-social-media">
           <a
-            href="https://facebook.com"
+            :href="CONTACT.FACEBOOK"
             target="_blank"
             class="social-icon"
             aria-label="Facebook"
@@ -88,7 +93,7 @@
             >
           </a>
           <a
-            href="#"
+            :href="CONTACT.FACEBOOK"
             class="social-icon"
             aria-label="Zalo"
           >

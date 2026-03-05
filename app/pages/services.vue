@@ -5,13 +5,13 @@
       <div class="decorative-logo logo-bg-1">
         <img
           src="/images/atq.png"
-          alt="ATQ Media"
+          :alt="CONTACT.NAME"
         >
       </div>
       <div class="decorative-logo logo-bg-2">
         <img
           src="/images/atq.png"
-          alt="ATQ Media"
+          :alt="CONTACT.NAME"
         >
       </div>
 
@@ -31,6 +31,7 @@
 </template>
 
 <script setup lang="ts">
+import { CONTACT } from '~/constants/contact'
 import ServiceHero from '~/components/services/ServiceHero.vue'
 import ServicesGrid from '~/components/services/ServicesGrid.vue'
 import WhyPartner from '~/components/services/WhyPartner.vue'
@@ -40,7 +41,7 @@ const { t } = useI18n()
 
 // Meta tags for Services page
 useHead({
-  title: `${t('services.grid.title')} - ATQ Media`,
+  title: `${t('services.grid.title')} - ${CONTACT.NAME}`,
   meta: [
     { name: 'description', content: t('services.hero.description') }
   ]

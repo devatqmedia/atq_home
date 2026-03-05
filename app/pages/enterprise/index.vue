@@ -21,12 +21,13 @@ import EnterpriseHero from '~/components/enterprise/EnterpriseHero.vue'
 import EnterpriseIntro from '~/components/enterprise/EnterpriseIntro.vue'
 import EnterpriseTeam from '~/components/enterprise/EnterpriseTeam.vue'
 import EnterpriseGallery from '~/components/enterprise/EnterpriseGallery.vue'
+import { CONTACT } from '~/constants/contact'
 
 const { t } = useI18n()
 
 // Meta tags for Enterprise page
 useHead({
-  title: `${t('enterprise.hero.title')} - ATQ Media`,
+  title: `${t('enterprise.hero.title')} - ${CONTACT.NAME}`,
   meta: [
     { name: 'description', content: t('enterprise.hero.description') }
   ]
