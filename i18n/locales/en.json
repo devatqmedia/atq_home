@@ -1,0 +1,216 @@
+{
+  "nav": {
+    "about": "About Us",
+    "products": "Services",
+    "enterprise": "Enterprise",
+    "careers": "Careers",
+    "home": "Home"
+  },
+  "hero": {
+    "company_name": "ATQ Media",
+    "description": "We provide comprehensive digital marketing solutions: multi-platform advertising, conversion-optimized website design, strategic TikTok channel building via video, and in-depth SEO to help businesses grow sustainably, clearly measured by data.",
+    "contact": "Contact Us"
+  },
+  "visionMission": {
+    "title": "Vision & Mission Statement",
+    "subtitle": "Our development orientation and commitment",
+    "vision": {
+      "title": "Vision",
+      "description": "To become a pioneer in the Marketing & Digital field in Vietnam, providing creative and effective solutions that help businesses grow sustainably in the digital age."
+    },
+    "mission": {
+      "title": "Mission",
+      "description": "Partnering with businesses to build strong brands and optimize business efficiency through comprehensive, creative, and clearly measured digital solutions."
+    }
+  },
+  "footer": {
+    "discover": "Discover",
+    "contact": "Contact Us",
+    "connect": "Connect With Us",
+    "company_full": "MEDIA COMPANY LIMITED",
+    "company_name": "ATQ Media",
+    "address": "Dao Ngoc Building, 88 Le Dinh Ly, Da Nang",
+    "addressTitle": "Address",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "seeMore": "See More",
+    "learnMore": "Explore Now",
+    "backToList": "Back to List"
+  },
+  "about": {
+    "partners": "Our Partners",
+    "partnersSubtitle": "Trusted and accompanied by leading brands",
+    "business": {
+      "title": "Business Areas",
+      "subtitle": "Comprehensive solutions for modern businesses"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "COMPREHENSIVE DIGITAL MARKETING SOLUTIONS FOR BUSINESSES",
+      "description": "Explore comprehensive marketing solutions at ATQ Media. From multi-platform advertising, website design to SEO and in-depth TikTok channel building.",
+      "cta": "Become our partner"
+    },
+    "grid": {
+      "title": "OUR SERVICES",
+      "advertising": {
+        "title": "Advertising",
+        "description": "Multi-platform advertising using Facebook, Google, and TikTok Ads"
+      },
+      "web": {
+        "title": "Website Design",
+        "description": "A website is not just the \"online face\" of a business, but also an effective business, communication, and customer connection tool."
+      },
+      "video": {
+        "title": "Video Marketing & TikTok Channel Building",
+        "description": "Building attractive, trending, and viral TikTok videos through a comprehensive strategy from idea to channel optimization."
+      },
+      "seo": {
+        "title": "In-depth SEO",
+        "description": "Building a sustainable SEO roadmap, from keyword research to technical and content optimization. Bringing websites to the top of Google, attracting quality traffic."
+      }
+    },
+    "why": {
+      "title": "WHY YOU SHOULD BECOME OUR PARTNER",
+      "items": {
+        "strategy": {
+          "title": "Data-Driven Strategy",
+          "description": "Every campaign is built from market analysis, customer behavior and optimized according to actual data."
+        },
+        "solution": {
+          "title": "Comprehensive Marketing Solution",
+          "description": "From multi-platform advertising, website design to SEO and video marketing – all in a synchronized ecosystem."
+        },
+        "focus": {
+          "title": "Focus on Business Performance",
+          "description": "Not just creating brand awareness, ATQ Media aims for revenue growth and sustainable conversion."
+        },
+        "partnership": {
+          "title": "Long-term Partnership",
+          "description": "Not just a service provider, we are a strategic partner accompanying businesses in long-term development."
+        },
+        "creative": {
+          "title": "Creative & Flexible Team",
+          "description": "Update trends quickly, catch good trends and always adjust strategies to suit each industry."
+        }
+      }
+    },
+    "contact": {
+      "title": "Discover how we can help you grow faster",
+      "description": "Contact us",
+      "cta": "Consult Now"
+    }
+  },
+  "careers": {
+    "title": "CAREERS",
+    "hero": {
+      "title": "WELCOME TO JOIN THE ATQ MEDIA TEAM",
+      "description": "We are always looking for creative, enthusiastic talents to build breakthrough entertainment products together and reach international levels.",
+      "cta": "View Open Positions"
+    },
+    "process": "RECRUITMENT PROCESS",
+    "steps": {
+      "step1": "Receive CV",
+      "step2": "Screening",
+      "step3": "Interview",
+      "step4": "Evaluation & Offer",
+      "step5": "Onboarding"
+    },
+    "at": "AT",
+    "positions": "OPEN POSITIONS AT",
+    "noPositions": "No open positions currently",
+    "apply": "Apply Now",
+    "form": {
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "coverLetter": "Cover Letter",
+      "cvLinks": "CV / Portfolio Links (One per line)",
+      "cvPlaceholder": "https://your-cv-link.com\nhttps://your-portfolio-link.com",
+      "submit": "Apply",
+      "sending": "Sending...",
+      "privacy": "By using this form you agree to the storage and processing of your data by this website."
+    },
+    "instructions": {
+      "title": "JOB APPLICATION INSTRUCTIONS",
+      "p1": "Thank you for your interest in a career at our company. To apply, please send your CV/resume to the email address: Hr.atqmedia247{'@'}gmail.com",
+      "p2": "Please use the following syntax for the email subject: [Applied Position] – Full Name",
+      "p3": "The application package includes:",
+      "li1": "Updated CV (PDF or Word)",
+      "li2": "Cover letter (if any)",
+      "li3": "Relevant certificates or degrees (if any)",
+      "p4": "We will contact suitable candidates as soon as possible. We look forward to receiving your application and hope to accompany you in our upcoming development journey!"
+    }
+  },
+  "jobDetail": {
+    "description": "JOB DESCRIPTION:",
+    "requirements": "CANDIDATE REQUIREMENTS:",
+    "benefits": "BENEFITS:",
+    "timeLocation": "WORKING TIME & LOCATION:",
+    "applyToday": "APPLY TODAY!",
+    "sendCV": "Send CV & Portfolio to Email:",
+    "slogan": "Write exploding and inspiring communication campaigns with ATQ Media!",
+    "notFound": "Job position does not exist or was not found.",
+    "backToList": "Back to Recruitment List"
+  },
+  "contact": {
+    "title": "CONTACT",
+    "connect": {
+      "title": "CONNECT WITH ATQ MEDIA",
+      "question": "Do you have questions, suggestions or want to cooperate with ATQ Media?",
+      "ready": "We are always ready to listen and support as quickly as possible."
+    },
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "submit": "Send Information"
+    },
+    "cooperation": {
+      "title": "Contact Us",
+      "subtitle": "Let us help you grow your business in the digital era"
+    }
+  },
+  "enterprise": {
+    "hero": {
+      "title": "CREATING SUSTAINABLE VALUE FOR EVERY BUSINESS IN THE DIGITAL ERA",
+      "description": "A leader in technology development and multi-channel marketing, ATQ Media brings a comprehensive solution ecosystem, helping businesses optimize costs and explode sales.",
+      "cta": "Contact Now"
+    },
+    "intro": {
+      "title": "We start from passion,\nbut the goal is to lead!",
+      "p1": "ATQ Media is a creative media-marketing unit, established with the aspiration to build a Vietnamese brand that reaches digital levels.\nWe specialize in providing overall communication solutions: building brand strategies, producing creative content, deploying multi-platform advertising, and developing a sustainable digital ecosystem.",
+      "p2": "With a spirit of innovation and a commitment to efficiency, ATQ Media is not just a deployment unit, but also a partner accompanying businesses on their long-term growth journey.",
+      "stats": {
+        "experience": "Years of Experience",
+        "clients": "Clients",
+        "partners": "Partners",
+        "countries": "Countries",
+        "moreThan": "Over"
+      }
+    },
+    "team": {
+      "title": "OUR TEAM",
+      "staff": "Members",
+      "experts": "Teams"
+    },
+    "gallery": {
+      "title": "Recruitment Process at ATQ Media"
+    }
+  },
+  "validation": {
+    "fullNameRequired": "Full name cannot be empty.",
+    "emailRequired": "Email cannot be empty.",
+    "emailInvalid": "Invalid email.",
+    "phoneRequired": "Phone number cannot be empty.",
+    "phoneInvalid": "Invalid phone number.",
+    "successApplication": "Your application has been sent successfully! We will contact you soon.",
+    "errorApplication": "Failed to send application! Please try again later."
+  }
+}

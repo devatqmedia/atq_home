@@ -1,0 +1,217 @@
+{
+  "nav": {
+    "about": "Về chúng tôi",
+    "products": "Dịch vụ",
+    "enterprise": "Doanh nghiệp",
+    "careers": "Tuyển dụng",
+    "home": "Trang chủ"
+  },
+  "hero": {
+    "company_name": "ATQ Media",
+    "description": "Chúng tôi cung cấp giải pháp Marketing số toàn diện: quảng cáo đa nền tảng, thiết kế website tối ưu chuyển đổi, xây dựng kênh TikTok bằng video chiến lược và SEO chuyên sâu giúp doanh nghiệp tăng trưởng bền vững, đo lường rõ ràng bằng dữ liệu.",
+    "contact": "Liên hệ"
+  },
+  "visionMission": {
+    "title": "Tuyên bố tầm nhìn & sứ mệnh",
+    "subtitle": "Định hướng phát triển và cam kết của chúng tôi",
+    "vision": {
+      "title": "Tầm nhìn",
+      "description": "Trở thành đơn vị tiên phong trong lĩnh vực Marketing & Digital tại Việt Nam, mang đến giải pháp sáng tạo và hiệu quả, giúp doanh nghiệp phát triển bền vững trong kỷ nguyên số."
+    },
+    "mission": {
+      "title": "Sứ mệnh",
+      "description": "Đồng hành cùng doanh nghiệp xây dựng thương hiệu mạnh, tối ưu hiệu quả kinh doanh thông qua các giải pháp Digital toàn diện, sáng tạo và được đo lường rõ ràng."
+    }
+  },
+  "footer": {
+    "discover": "Khám phá",
+    "contact": "Liên hệ với chúng tôi",
+    "connect": "Kết nối với chúng tôi",
+    "company_full": "CÔNG TY TNHH TRUYỀN THÔNG",
+    "company_name": "ATQ Media",
+    "address": "Tòa Nhà Đào Ngọc, 88 Lê Đình Lý, Đà Nẵng",
+    "addressTitle": "Địa chỉ",
+    "phoneTitle": "Điện thoại",
+    "emailTitle": "Email"
+  },
+  "common": {
+    "loading": "Đang tải...",
+    "error": "Có lỗi xảy ra",
+    "retry": "Thử lại",
+    "seeMore": "Xem thêm",
+    "learnMore": "Khám phá ngay",
+    "backToList": "Quay lại danh sách"
+  },
+  "about": {
+    "partners": "Đối tác của chúng tôi",
+    "partnersSubtitle": "Tin tưởng và đồng hành cùng những thương hiệu hàng đầu",
+    "business": {
+      "title": "Lĩnh vực kinh doanh",
+      "subtitle": "Giải pháp toàn diện cho doanh nghiệp hiện đại"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "GIẢI PHÁP DIGITAL MARKETING TOÀN DIỆN CHO DOANH NGHIỆP",
+      "description": "Khám phá các giải pháp marketing toàn diện tại ATQ Media. Từ quảng cáo đa nền tảng, thiết kế website đến SEO và xây kênh TikTok chuyên sâu.",
+      "cta": "Trở thành đối tác của chúng tôi"
+    },
+    "grid": {
+      "title": "DỊCH VỤ CỦA CHÚNG TÔI",
+      "advertising": {
+        "title": "Quảng Cáo",
+        "description": "Quảng cáo đa nền tảng sử dụng Facebook, Google và TikTok Ads"
+      },
+      "web": {
+        "title": "Thiết kế Website",
+        "description": "Website không chỉ là “bộ mặt online” của doanh nghiệp, mà còn là công cụ kinh doanh, truyền thông và kết nối khách hàng."
+      },
+      "video": {
+        "title": "Video Marketing & Xây Kênh TikTok",
+        "description": "Xây dựng video TikTok thu hút, bắt trend và viral, thông qua chiến lược toàn diện từ ý tưởng đến tối ưu kênh."
+      },
+      "seo": {
+        "title": "SEO Chuyên Sâu",
+        "description": "Xây dựng lộ trình SEO bền vững, từ nghiên cứu từ khóa đến tối ưu kỹ thuật và nội dung. Đưa website lên top Google, thu hút traffic chất lượng."
+      }
+    },
+    "why": {
+      "title": "TẠI SAO BẠN NÊN TRỞ THÀNH ĐỐI TÁC CỦA CHÚNG TÔI",
+      "items": {
+        "strategy": {
+          "title": "Chiến lược dựa trên dữ liệu",
+          "description": "Mọi chiến dịch đều được xây dựng từ phân tích thị trường, hành vi khách hàng và tối ưu theo số liệu thực tế."
+        },
+        "solution": {
+          "title": "Giải pháp marketing toàn diện",
+          "description": "Từ quảng cáo đa nền tảng, thiết kế website đến SEO và video marketing – tất cả trong một hệ sinh thái đồng bộ."
+        },
+        "focus": {
+          "title": "Tập trung vào hiệu quả kinh doanh",
+          "description": "Không chỉ tạo độ nhận diện, ATQ Media hướng đến tăng trưởng doanh thu và chuyển đổi bền vững."
+        },
+        "partnership": {
+          "title": "Đồng hành lâu dài",
+          "description": "Không chỉ là nhà cung cấp dịch vụ, chúng tôi là đối tác chiến lược cùng doanh nghiệp phát triển dài hạn."
+        },
+        "creative": {
+          "title": "Đội ngũ sáng tạo & linh hoạt",
+          "description": "Cập nhật xu hướng nhanh, bắt trend tốt và luôn điều chỉnh chiến lược phù hợp từng ngành nghề."
+        }
+      }
+    },
+    "contact": {
+      "title": "Khám phá cách chúng tôi có thể giúp bạn phát triển nhanh hơn",
+      "description": "Liên hệ với chúng tôi",
+      "cta": "Tư vấn ngay"
+    }
+  },
+  "careers": {
+    "title": "TUYỂN DỤNG",
+    "hero": {
+      "title": "CHÀO MỪNG BẠN GIA NHẬP ĐỘI NGŨ ATQ Media",
+      "description": "Chúng tôi luôn tìm kiếm những tài năng sáng tạo, nhiệt huyết để cùng nhau xây dựng những sản phẩm giải trí đột phá và vươn tầm quốc tế.",
+      "cta": "Xem các vị trí đang tuyển"
+    },
+    "process": "QUY TRÌNH TUYỂN DỤNG",
+    "steps": {
+      "step1": "Tiếp nhận hồ sơ",
+      "step2": "Sàng lọc hồ sơ",
+      "step3": "Phỏng vấn",
+      "step4": "Đánh giá & Mời hợp tác",
+      "step5": "Gia nhập ATQ Media"
+    },
+    "at": "TẠI",
+    "positions": "CÁC VỊ TRÍ ĐANG TUYỂN TẠI",
+    "noPositions": "Hiện chưa có vị trí tuyển dụng nào",
+    "apply": "Ứng tuyển",
+    "form": {
+      "fullName": "Họ và tên",
+      "email": "Email",
+      "phone": "Số điện thoại",
+      "coverLetter": "Thư xin việc",
+      "cvLinks": "Link CV / Portfolio (Mỗi link một dòng)",
+      "cvPlaceholder": "https://link-cv-cua-ban.com\nhttps://link-portfolio-cua-ban.com",
+      "submit": "Ứng tuyển",
+      "sending": "Đang gửi...",
+      "privacy": "Bằng cách sử dụng biểu mẫu này bạn đồng ý với việc lưu trữ và xử lý dữ liệu của bạn bởi trang web này."
+    },
+    "instructions": {
+      "title": "HƯỚNG DẪN GỬI HỒ SƠ ỨNG TUYỂN",
+      "p1": "Cảm ơn bạn đã quan tâm đến cơ hội nghề nghiệp tại công ty chúng tôi. Để ứng tuyển, vui lòng gửi CV/hồ sơ cá nhân về địa chỉ email: Hr.atqmedia247{'@'}gmail.com",
+      "p2": "Tiêu đề email vui lòng ghi theo cú pháp: [Vị trí ứng tuyển] – Họ và tên",
+      "p3": "Hồ sơ bao gồm:",
+      "li1": "CV cập nhật (PDF hoặc Word)",
+      "li2": "Thư ứng tuyển (nếu có)",
+      "li3": "Các chứng chỉ, bằng cấp liên quan (nếu có)",
+      "p4": "Chúng tôi sẽ liên hệ với những ứng viên phù hợp trong thời gian sớm nhất. Rất mong nhận được hồ sơ của bạn và hy vọng sẽ sớm được đồng hành cùng bạn trong chặng đường phát triển sắp tới!"
+    }
+  },
+  "jobDetail": {
+    "description": "MÔ TẢ CÔNG VIỆC:",
+    "requirements": "YÊU CẦU ỨNG VIÊN:",
+    "benefits": "QUYỀN LỢI:",
+    "timeLocation": "THỜI GIAN & ĐỊA ĐIỂM LÀM VIỆC:",
+    "applyToday": "ỨNG TUYỂN NGAY HÔM NAY!",
+    "sendCV": "Gửi CV & Portfolio về Email:",
+    "slogan": "Cùng ATQ Media viết nên những chiến dịch truyền thông bùng nổ và đầy cảm hứng!",
+    "notFound": "Vị trí tuyển dụng không tồn tại hoặc không tìm thấy.",
+    "backToList": "Quay lại danh sách tuyển dụng"
+  },
+  "contact": {
+    "title": "LIÊN HỆ",
+    "connect": {
+      "title": "KẾT NỐI VỚI ATQ Media",
+      "question": "Bạn có câu hỏi, góp ý hay muốn hợp tác cùng ATQ Media?",
+      "ready": "Chúng tôi luôn sẵn sàng lắng nghe và hỗ trợ nhanh nhất."
+    },
+    "form": {
+      "name": "Họ và tên",
+      "email": "Email",
+      "subject": "Tiêu đề",
+      "message": "Lời nhắn",
+      "submit": "Gửi thông tin"
+    },
+    "cooperation": {
+      "title": "Liên hệ với chúng tôi",
+      "subtitle": "Hãy để chúng tôi giúp bạn phát triển doanh nghiệp trong kỷ nguyên số"
+    }
+  },
+  "enterprise": {
+    "hero": {
+      "title": "KIẾN TẠO GIÁ TRỊ VỮNG BỀN CHO MỌI DOANH NGHIỆP TRONG KỶ NGUYÊN SỐ",
+      "description": "Dẫn đầu trong lĩnh vực phát triển công nghệ và marketing đa kênh, ATQ Media mang đến hệ sinh thái giải pháp toàn diện, giúp doanh nghiệp tối ưu chi phí và bùng nổ doanh số.",
+      "cta": "Liên hệ ngay"
+    },
+    "intro": {
+      "title": "Chúng tôi bắt đầu từ đam mê,\nnhưng mục tiêu là dẫn đầu!",
+      "p1": "ATQ Media là đơn vị truyền thông – marketing sáng tạo, được thành lập với khát vọng xây dựng thương hiệu Việt vươn tầm số hóa.",
+      "p2": "Chúng tôi chuyên cung cấp giải pháp truyền thông tổng thể: xây dựng chiến lược thương hiệu, sản xuất nội dung sáng tạo, triển khai quảng cáo đa nền tảng và phát triển hệ sinh thái digital bền vững.",
+      "p3": "Với tinh thần đổi mới và cam kết hiệu quả, ATQ Media không chỉ là đơn vị triển khai, mà còn là đối tác đồng hành cùng doanh nghiệp trên hành trình tăng trưởng dài hạn.",
+      "stats": {
+        "experience": "Năm kinh nghiệm",
+        "clients": "Khách hàng",
+        "partners": "Đối tác",
+        "countries": "Quốc gia",
+        "moreThan": "Hơn"
+      }
+    },
+    "team": {
+      "title": "ĐỘI NGŨ CỦA CHÚNG TÔI",
+      "staff": "Thành viên",
+      "experts": "Đội nhóm"
+    },
+    "gallery": {
+      "title": "Quy trình tuyển dụng tại ATQ Media"
+    }
+  },
+  "validation": {
+    "fullNameRequired": "Họ và tên không được để trống.",
+    "emailRequired": "Email không được để trống.",
+    "emailInvalid": "Email không hợp lệ.",
+    "phoneRequired": "Số điện thoại không được để trống.",
+    "phoneInvalid": "Số điện thoại không hợp lệ.",
+    "successApplication": "Đơn ứng tuyển của bạn đã được gửi thành công! Chúng tôi sẽ liên hệ lại với bạn sớm.",
+    "errorApplication": "Gửi đơn ứng tuyển thất bại! Vui lòng thử lại sau."
+  }
+}

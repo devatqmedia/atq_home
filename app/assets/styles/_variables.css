@@ -1,0 +1,48 @@
+/* assets/styles/_variables.css */
+
+:root {
+  /* --- Typography --- */
+  --font-family-base: 'Inter', sans-serif;
+  --font-line-height: 1.5;
+
+  /* --- Brand Colors (Gradients) --- */
+  --gradient-primary: linear-gradient(90deg, #008CED 0%, #FF68D2 55.29%, #C5008B 100%);
+  --gradient-primary-hover: linear-gradient(360deg, #1864AA 0%, #165793 50.96%, #013570 100%);
+  --gradient-underline: linear-gradient(180deg, #FF4FBF 0%, #2563EB 100%);
+  --gradient-dark-blue: linear-gradient(180deg, #02235B 0%, #032156 100%);
+  --gradient-surface: linear-gradient(180deg, #02235B 0%, #032156 100%);
+  --gradient-accent: linear-gradient(0deg, #00C0FA, #0181F0, #015EEA);
+
+  /* --- Functional Colors --- */
+  --color-primary: #0181F0;
+  --color-secondary: #21D4BB; /* Studio color */
+  
+  /* Backgrounds */
+  --bg-dark: #171717;
+  --bg-dark-soft: #242424;
+  --bg-surface: #323232;
+  --bg-white: #FFFFFF;
+  --color-white: #FFFFFF;
+  
+  /* Text Colors */
+  --text-main: #FFFFFF;
+  --text-muted: #CCCCCC;
+  --text-dark: #171717;
+  --text-gray: #666666;
+  --text-accent: #00C0FA;
+
+  /* --- Card & Surface Styles --- */
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --card-border: rgba(255, 255, 255, 0.1);
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --card-radius: 12px;
+
+  /* --- Shared Constants --- */
+  --header-height: 80px;
+  --container-max-width: 1280px;
+
+  /* --- Flag Colors --- */
+  --flag-vn-red: #D80027;
+  --flag-vn-yellow: #FFDA44;
+  --flag-uk-blue: #0053B5;
+}

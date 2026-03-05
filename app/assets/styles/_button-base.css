@@ -1,0 +1,55 @@
+/* assets/styles/_button-base.css */
+
+.button-base {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 24px;
+  gap: 10px;
+  border-radius: var(--card-radius);
+  border: none;
+  cursor: pointer;
+  background: var(--gradient-primary);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  position: relative;
+}
+
+.button-base:hover {
+  background: var(--gradient-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(1, 129, 240, 0.3);
+}
+
+.button-base:active {
+  transform: translateY(0);
+}
+
+.button-base .button-text {
+  font-family: var(--font-family-base);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: var(--font-line-height);
+  color: var(--text-main);
+  white-space: nowrap;
+}
+
+.button-base .button-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  color: var(--text-main);
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .button-base {
+    padding: 10px 20px;
+    gap: 8px;
+  }
+  .button-base .button-text {
+    font-size: 16px;
+  }
+}

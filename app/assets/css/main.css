@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-family-base) !important;
+  
+  /* Backgrounds */
+  --color-bg-dark: var(--bg-dark);
+  --color-bg-dark-soft: var(--bg-dark-soft);
+  --color-bg-surface: var(--bg-surface);
+  
+  /* Text */
+  --color-text-main: var(--text-main);
+  --color-text-muted: var(--text-muted);
+  --color-text-accent: var(--text-accent);
+  
+  /* Brand */
+  --color-primary-brand: var(--color-primary);
+  --color-secondary-brand: var(--color-secondary);
+}
+
+body {
+  font-family: var(--font-family-base);
+  line-height: var(--font-line-height);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
